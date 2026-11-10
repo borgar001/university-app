@@ -1,0 +1,15 @@
+.navbar {
+  background: #6eaceb;
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  padding: 14px;
+}
+.navbar a {
+  color: #fff;
+  text-decoration: none;
+}
+.navbar a:hover,
+.navbar a:focus-visible {
+  text-decoration: underline;
+}
