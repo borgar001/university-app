@@ -1,16 +1,17 @@
+import { useState } from "react";
 import "./StudentFrm.css";
-import  useState  from "react";
 function StudentForm(){
-    const[nom,setNOm]=useState(""); 
-    const[prenom,setPrenom]=useState("");
-    const[image,setImage]=useState("");
+    const[nom, setNom] = useState("")
+    const[prenom, setPrenom] = useState("")
+    const[image,setImage] = useState("")
+
     return(<>
 
     <main>
     <div className="form"><center>
         <p><label><strong>Ajouter etudiant</strong></label></p>
         <p><label className="gg">nom:</label></p>
-        <p><input id="nom" type="text" placeholder="donner votre nom" value={nom} onChange={(e)=> setNOm(e.target.value)}></input></p>
+        <p><input id="nom" type="text" placeholder="donner votre nom" value={nom} onChange={(e)=> setNom(e.target.value)}></input></p>
         <p><label className="gg">prenom:</label></p>
         <p><input id="prenom" type="text" placeholder="donner votre prenom" value={prenom} onChange={(e)=>setPrenom(e.target.value)}></input></p>
         <p><label className="gg">Email:</label></p>
