@@ -4,3 +4,8 @@
     font-weight: bold;
     line-height: 1.5;
 }
+.btn1{
+    color: black;
+    background-color:bisque;
+    border-radius: 12%;
+}

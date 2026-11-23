@@ -23,10 +23,12 @@ setcordonneeVisibles(!cordonneeVisibles);
       <p><strong>Année :</strong> {props.anneeEtude}</p>
       <p><strong>Groupe :</strong> {props.groupe}</p>
       <p><strong>Ville :</strong> {ville}</p> 
-       <button onClick={basculer} >
+       <button onClick={basculer} className="btn1" >
        {cordonneeVisibles
        ?"Masquer les coordonnees"
       :"Afficher les coordonnees"}</button>
+      <button className="btn1">effacer</button>
+      <button className="btn1">modifier</button>
     </div>
   
   );

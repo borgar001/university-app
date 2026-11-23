@@ -9,8 +9,7 @@ import StudentForm from "./components/StudentFrm.jsx";
 
 
 
-function App() {
-  
+function App() {  
  
  const[etudiants,setEtudiants]=useState([
   {
