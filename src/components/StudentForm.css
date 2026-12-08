@@ -1,0 +1,68 @@
+.form {
+  max-width: 460px;
+  margin: 24px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+}
+.form h3 {
+  margin: 0 0 12px;
+  text-align: center;
+  color: #35688a;
+}
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+.gg {
+  color: crimson;
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1.5;
+}
+.form-field input,
+.form-field select {
+  padding: 8px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 15px;
+}
+.form-error {
+  color: crimson;
+  font-size: 14px;
+  margin: 0 0 12px;
+  text-align: center;
+}
+.form-preview {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  align-self: center;
+}
+.form-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.btn1 {
+  color: black;
+  background-color: bisque;
+  border: 1px solid #d9b98f;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+  display: inline-block;
+}
+.btn1:hover {
+  filter: brightness(0.95);
+}
+.btn-danger {
+  background-color: #f8c9c9;
+  border-color: #d98f8f;
+}

@@ -1,0 +1,22 @@
+.home {
+  text-align: center;
+  padding: 60px 16px;
+}
+.home h2 {
+  color: #35688a;
+}
+.home p {
+  color: #555;
+}
+.home-link {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 20px;
+  background: #6eaceb;
+  color: #fff;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.home-link:hover {
+  background: #35688a;
+}

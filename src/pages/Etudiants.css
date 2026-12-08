@@ -1,0 +1,25 @@
+.toolbar {
+  max-width: 1000px;
+  margin: 20px auto 0;
+  padding: 0 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+.searchbar {
+  flex: 1 1 260px;
+  padding: 10px 14px;
+  font-size: 16px;
+  border: 1px solid #6eaceb;
+  border-radius: 20px;
+  outline: none;
+}
+.searchbar:focus {
+  box-shadow: 0 0 0 3px rgba(110, 172, 235, 0.35);
+}
+.no-result {
+  text-align: center;
+  color: #666;
+  margin: 24px 0;
+}

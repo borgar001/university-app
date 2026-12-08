@@ -6,8 +6,14 @@
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 24px;
 }
-.action1{
-color:black;
-background-color: bisque;
-border-radius: 20%;
+.action1 {
+  color: black;
+  background-color: bisque;
+  border: 1px solid #d9b98f;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+.action1:hover {
+  filter: brightness(0.95);
 }
